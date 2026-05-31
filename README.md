@@ -65,13 +65,14 @@ EDA_Portfolio/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/eda-portfolio.git
-cd eda-portfolio
+git clone https://github.com/TempestTwilight/Data-Visualization.git
+cd Data-Visualization
 uv sync
-uv run jupyter notebook
 ```
 
 ## About Me
 
-I am a first-year student at the Vishwakarma University, Pune who is very interested in the various trends and patterns in data. I work on EDA projects to hone my analytical skills while learning about how data influences decision making. Each project goes from raw data to actionable insights — with clean code, clear visualizations, and honest interpretation.
----
+I am a first-year student at the Vishwakarma University, Pune who is very interested in the various trends and 
+patterns in data. I work on EDA projects to hone my analytical skills while learning about how data influences 
+decision making. Each project goes from raw data to actionable insights — with clean code, clear visualizations, 
+and honest interpretation.
